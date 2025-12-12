@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Construtora Exemplo</title>
+    <meta name="description" content="Materiais e serviços para construção civil.">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- HEADER / NAV -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-yellow-600 text-white flex items-center justify-center font-bold rounded">
+                    CE
+                </div>
+                <div>
+                    <h1 class="text-lg font-semibold">Construtora Exemplo</h1>
+                    <p class="text-sm text-gray-500">Materiais e soluções para sua obra</p>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm">
+                <a href="#servicos" class="text-gray-700 hover:text-gray-900">Serviços</a>
+                <a href="#produtos" class="text-gray-700 hover:text-gray-900">Produtos</a>
+                <a href="#sobre" class="text-gray-700 hover:text-gray-900">Sobre</a>
+                <a href="#contato" class="text-gray-700 hover:text-gray-900">Contato</a>
+                <button id="cart-btn" class="relative bg-yellow-600 text-white px-4 py-2 rounded text-sm font-medium">
+                    Carrinho
+                    <span id="cart-count"
+                        class="absolute -top-2 -right-2 bg-red-600 text-white text-xs font-semibold rounded-full w-6 h-6 flex items-center justify-center">0</span>
+                </button>
+            </nav>
+
+            <div class="md:hidden flex items-center gap-3">
+                <button id="mobile-cart"
+                    class="relative bg-yellow-600 text-white px-3 py-2 rounded text-sm font-medium">
+                    <span class="sr-only">Carrinho</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 3h2l.4 2M7 13h10l4-8H5.4"></path>
+                    </svg>
+                    <span id="cart-count-mobile"
+                        class="absolute -top-2 -right-2 bg-red-600 text-white text-xs font-semibold rounded-full w-5 h-5 flex items-center justify-center">0</span>
+                </button>
+
+                <button id="btn-menu" aria-expanded="false" aria-controls="mobile-menu" class="text-gray-700">
+                    Menu
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden border-t border-gray-100">
+            <div class="px-6 py-4 space-y-3">
+                <a href="#servicos" class="block text-gray-700">Serviços</a>
+                <a href="#produtos" class="block text-gray-700">Produtos</a>
+                <a href="#sobre" class="block text-gray-700">Sobre</a>
+                <a href="#contato" class="block text-gray-700">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="bg-white">
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight">
+                    Materiais de qualidade para cada etapa da sua obra
+                </h2>
+                <p class="mt-4 text-gray-600 max-w-xl">
+                    Entregamos materiais, ferramentas e serviços com atendimento especializado para profissionais e
+                    clientes finais.
+                </p>
+                <div class="mt-6 flex gap-4">
+                    <a href="#produtos" class="bg-yellow-600 text-white px-5 py-3 rounded font-medium">Ver produtos</a>
+                    <a href="#contato" class="border border-gray-300 text-gray-700 px-5 py-3 rounded">Solicitar
+                        orçamento</a>
+                </div>
+                <div class="mt-8 grid grid-cols-2 gap-4 text-sm text-gray-600">
+                    <div>
+                        <strong class="block text-gray-900">Entrega rápida</strong>
+                        Entregamos em toda a região.
+                    </div>
+                    <div>
+                        <strong class="block text-gray-900">Atendimento técnico</strong>
+                        Suporte para escolher materiais.
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full">
+                <img src="ObraemConstrucao.jpg" alt="Obra em construção"
+                    class="w-full h-64 md:h-80 object-cover rounded shadow-sm">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="max-w-7xl mx-auto px-6 py-12">
+        <h3 class="text-2xl font-bold text-gray-900">Nossos serviços</h3>
+        <p class="mt-2 text-gray-600 max-w-2xl">Soluções completas para obras residenciais e comerciais.</p>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded shadow-sm">
+                <h4 class="font-semibold text-gray-900">Venda de materiais</h4>
+                <p class="mt-2 text-sm text-gray-600">Cimento, areia, blocos, ferragens e mais.</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow-sm">
+                <h4 class="font-semibold text-gray-900">Aluguel de equipamentos</h4>
+                <p class="mt-2 text-sm text-gray-600">Andaimes, betoneiras e ferramentas pesadas.</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow-sm">
+                <h4 class="font-semibold text-gray-900">Serviços técnicos</h4>
+                <p class="mt-2 text-sm text-gray-600">Instalação, corte e assessoria técnica.</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow-sm">
+                <h4 class="font-semibold text-gray-900">Orçamentos personalizados</h4>
+                <p class="mt-2 text-sm text-gray-600">Planilhas e acompanhamento de custos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section id="produtos" class="bg-gray-50 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900">Produtos em destaque</h3>
+                    <p class="text-sm text-gray-600">Use a busca para filtrar por nome.</p>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <label for="search" class="sr-only">Buscar produtos</label>
+                    <input id="search" type="search" placeholder="Buscar produto..."
+                        class="px-3 py-2 rounded border border-gray-200 text-sm w-48">
+                    <button id="btn-catalogo" aria-controls="catalogo-extra" aria-expanded="false"
+                        class="text-sm text-gray-700">Ver catálogo completo</button>
+                </div>
+            </div>
+
+            <div id="grid-produtos" class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 3 itens iniciais -->
+                <article class="produto bg-white rounded shadow-sm overflow-hidden" data-name="cimento cp ii 50kg"
+                    data-price="28.90" data-img="SacoCimento.webp">
+                    <img src="SacoCimento.webp" alt="Saco de cimento" class="w-full h-44 object-cover">
+                    <div class="p-4">
+                        <h4 class="font-semibold text-gray-900">Cimento CP II 50kg</h4>
+                        <p class="mt-2 text-sm text-gray-600">Alta resistência para estruturas.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="font-bold text-gray-900">R$ 28,90</span>
+                            <div class="flex gap-2">
+                                <button
+                                    class="btn-detalhe text-sm border border-gray-300 px-3 py-2 rounded">Detalhes</button>
+                                <button
+                                    class="btn-comprar text-sm bg-yellow-600 text-white px-3 py-2 rounded">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="produto bg-white rounded shadow-sm overflow-hidden" data-name="kit ferramentas"
+                    data-price="199.00" data-img="Ferramentas.jpg">
+                    <img src="Ferramentas.jpg" alt="Ferramentas" class="w-full h-44 object-cover">
+                    <div class="p-4">
+                        <h4 class="font-semibold text-gray-900">Kit ferramentas</h4>
+                        <p class="mt-2 text-sm text-gray-600">Ferramentas manuais essenciais.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="font-bold text-gray-900">R$ 199,00</span>
+                            <div class="flex gap-2">
+                                <button
+                                    class="btn-detalhe text-sm border border-gray-300 px-3 py-2 rounded">Detalhes</button>
+                                <button
+                                    class="btn-comprar text-sm bg-yellow-600 text-white px-3 py-2 rounded">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="produto bg-white rounded shadow-sm overflow-hidden" data-name="tubos pvc"
+                    data-price="12.50" data-img="tubopvc.jpg">
+                    <img src="tubopvc.jpg" alt="Tubos e conexões" class="w-full h-44 object-cover">
+                    <div class="p-4">
+                        <h4 class="font-semibold text-gray-900">Tubos PVC</h4>
+                        <p class="mt-2 text-sm text-gray-600">Várias bitolas e conexões.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="font-bold text-gray-900">A partir de R$ 12,50</span>
+                            <div class="flex gap-2">
+                                <button
+                                    class="btn-detalhe text-sm border border-gray-300 px-3 py-2 rounded">Detalhes</button>
+                                <button
+                                    class="btn-comprar text-sm bg-yellow-600 text-white px-3 py-2 rounded">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- itens extras ocultos (serão inseridos via JS) -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="max-w-7xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+            <div class="md:col-span-2">
+                <h3 class="text-2xl font-bold text-gray-900">Sobre a Construtora Exemplo</h3>
+                <p class="mt-4 text-gray-600">Com anos de experiência no mercado, oferecemos materiais de qualidade,
+                    atendimento técnico e logística eficiente para sua obra. Trabalhamos com fornecedores confiáveis e
+                    garantimos suporte do orçamento à entrega.</p>
+                <ul class="mt-4 text-gray-600 space-y-2">
+                    <li>• Atendimento especializado para profissionais</li>
+                    <li>• Entrega e logística própria</li>
+                    <li>• Garantia de procedência dos materiais</li>
+                </ul>
+            </div>
+
+            <div class="bg-white p-6 rounded shadow-sm">
+                <h4 class="font-semibold text-gray-900">Horário de atendimento</h4>
+                <p class="mt-2 text-gray-600">Seg a Sex 8:00–18:00</p>
+                <p class="mt-2 text-gray-600">Sáb 8:00–12:00</p>
+                <p class="mt-4 text-sm text-gray-500">Endereço: Rua Exemplo, 123 - Caxias do Sul, RS</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+                <h3 class="text-2xl font-bold text-gray-900">Fale conosco</h3>
+                <p class="mt-2 text-gray-600">Peça um orçamento ou tire dúvidas com nossa equipe.</p>
+
+                <div class="mt-6 space-y-4 text-gray-700">
+                    <div>
+                        <strong>Telefone</strong>
+                        <div class="text-sm text-gray-600">(54) 99999-9999</div>
+                    </div>
+                    <div>
+                        <strong>E-mail</strong>
+                        <div class="text-sm text-gray-600">contato@construtoraexemplo.com.br</div>
+                    </div>
+                    <div>
+                        <strong>Endereço</strong>
+                        <div class="text-sm text-gray-600">Rua Exemplo, 123 - Caxias do Sul, RS</div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="bg-gray-50 p-6 rounded shadow-sm" action="#" method="post" aria-label="Formulário de contato">
+                <label class="block text-sm font-medium text-gray-700">Nome</label>
+                <input type="text" name="nome" class="mt-1 w-full rounded border-gray-300 p-2" required>
+
+                <label class="block text-sm font-medium text-gray-700 mt-4">E-mail</label>
+                <input type="email" name="email" class="mt-1 w-full rounded border-gray-300 p-2" required>
+
+                <label class="block text-sm font-medium text-gray-700 mt-4">Mensagem</label>
+                <textarea name="mensagem" rows="4" class="mt-1 w-full rounded border-gray-300 p-2" required></textarea>
+
+                <div class="mt-4">
+                    <button type="submit" class="bg-yellow-600 text-white px-4 py-2 rounded font-medium">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-gray-200">
+        <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between">
+            <div class="text-sm">© <strong>Construtora Exemplo</strong> — Todos os direitos reservados</div>
+            <div class="mt-4 md:mt-0 text-sm">Desenvolvido por Codez</div>
+        </div>
+    </footer>
+
+    <!-- MODAL DETALHE PRODUTO -->
+    <div id="modal" class="fixed inset-0 bg-black bg-opacity-40 hidden items-center justify-center p-4">
+        <div class="bg-white rounded max-w-xl w-full shadow-lg overflow-hidden">
+            <div class="p-4 flex items-start justify-between">
+                <div>
+                    <h4 id="modal-title" class="text-lg font-semibold text-gray-900"></h4>
+                    <p id="modal-price" class="text-sm text-gray-700 mt-1"></p>
+                </div>
+                <button id="modal-close" class="text-gray-600">Fechar</button>
+            </div>
+            <div class="p-4 border-t border-gray-100 grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img id="modal-img" src="" alt="" class="w-full h-48 object-cover rounded">
+                <div>
+                    <p id="modal-desc" class="text-gray-600"></p>
+                    <div class="mt-4">
+                        <button id="modal-buy" class="bg-yellow-600 text-white px-4 py-2 rounded">Adicionar ao
+                            carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        (function () {
+            // Mobile menu toggle
+            const btnMenu = document.getElementById('btn-menu');
+            const mobileMenu = document.getElementById('mobile-menu');
+            btnMenu.addEventListener('click', () => {
+                const open = mobileMenu.classList.toggle('hidden');
+                btnMenu.setAttribute('aria-expanded', String(!open));
+            });
+
+            // Cart counter
+            let cartCount = 0;
+            const cartCountEl = document.getElementById('cart-count');
+            const cartCountMobileEl = document.getElementById('cart-count-mobile');
+
+            function updateCartUI() {
+                cartCountEl.textContent = String(cartCount);
+                cartCountMobileEl.textContent = String(cartCount);
+            }
+
+            // Product modal
+            const modal = document.getElementById('modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalPrice = document.getElementById('modal-price');
+            const modalImg = document.getElementById('modal-img');
+            const modalDesc = document.getElementById('modal-desc');
+            const modalClose = document.getElementById('modal-close');
+            const modalBuy = document.getElementById('modal-buy');
+
+            function openModal(data) {
+                modalTitle.textContent = data.name;
+                modalPrice.textContent = 'R$ ' + Number(data.price).toFixed(2);
+                modalImg.src = data.img;
+                modalImg.alt = data.name;
+                modalDesc.textContent = data.desc || 'Descrição do produto.';
+                modal.classList.remove('hidden');
+                modal.style.display = 'flex';
+            }
+
+            function closeModal() {
+                modal.classList.add('hidden');
+                modal.style.display = '';
+            }
+
+            modalClose.addEventListener('click', closeModal);
+            modal.addEventListener('click', function (e) {
+                if (e.target === modal) closeModal();
+            });
+
+            // Handle product actions (delegation)
+            const grid = document.getElementById('grid-produtos');
+            grid.addEventListener('click', function (e) {
+                const btn = e.target.closest('button');
+                if (!btn) return;
+
+                const card = btn.closest('.produto');
+                if (!card) return;
+
+                const name = card.getAttribute('data-name');
+                const price = card.getAttribute('data-price');
+                const img = card.getAttribute('data-img');
+
+                if (btn.classList.contains('btn-detalhe')) {
+                    openModal({ name: capitalize(name), price: price, img: img, desc: 'Informações técnicas e uso recomendado.' });
+                } else if (btn.classList.contains('btn-comprar')) {
+                    cartCount += 1;
+                    updateCartUI();
+                }
+            });
+
+            // Modal buy button increments cart
+            modalBuy.addEventListener('click', function () {
+                cartCount += 1;
+                updateCartUI();
+                closeModal();
+            });
+
+            // Search filter
+            const search = document.getElementById('search');
+            search.addEventListener('input', function () {
+                const q = search.value.trim().toLowerCase();
+                const produtos = grid.querySelectorAll('.produto');
+                produtos.forEach(p => {
+                    const name = p.getAttribute('data-name') || '';
+                    p.style.display = name.includes(q) ? '' : 'none';
+                });
+            });
+
+            // "Ver catálogo completo" - insere 9 itens extras (reaproveitando imagens)
+            const btnCatalogo = document.getElementById('btn-catalogo');
+            let extrasInserted = false;
+            btnCatalogo.addEventListener('click', function () {
+                if (!extrasInserted) {
+                    const extras = [
+                        { name: 'Blocos de concreto', price: '2.50', img: 'SacoCimento.webp', desc: 'Dimensões variadas para alvenaria.' },
+                        { name: 'Areia lavada', price: '120.00', img: 'Ferramentas.jpg', desc: 'Ideal para argamassa e concreto.' },
+                        { name: 'Ferragens', price: '0.00', img: 'tubopvc.jpg', desc: 'Vergalhões e arames para estrutura.' },
+                        { name: 'Cimento para reboco', price: '30.50', img: 'SacoCimento.webp', desc: 'Formulação específica para acabamento.' },
+                        { name: 'Martelo profissional', price: '45.00', img: 'Ferramentas.jpg', desc: 'Cabo ergonômico e cabeça reforçada.' },
+                        { name: 'Tubo rígido 3/4"', price: '9.90', img: 'tubopvc.jpg', desc: 'Alta durabilidade e fácil instalação.' },
+                        { name: 'Cimento rápido', price: '32.00', img: 'SacoCimento.webp', desc: 'Secagem acelerada para pequenos reparos.' },
+                        { name: 'Alicate universal', price: '39.90', img: 'Ferramentas.jpg', desc: 'Corte e aperto com precisão.' },
+                        { name: 'Kit instalação hidráulica', price: '79.90', img: 'tubopvc.jpg', desc: 'Conjunto com tubos e conexões básicas.' }
+                    ];
+
+                    extras.forEach(item => {
+                        const art = document.createElement('article');
+                        art.className = 'produto bg-white rounded shadow-sm overflow-hidden';
+                        art.setAttribute('data-name', item.name.toLowerCase());
+                        art.setAttribute('data-price', item.price);
+                        art.setAttribute('data-img', item.img);
+
+                        art.innerHTML = `
+              <img src="${item.img}" alt="${item.name}" class="w-full h-44 object-cover">
+              <div class="p-4">
+                <h4 class="font-semibold text-gray-900">${item.name}</h4>
+                <p class="mt-2 text-sm text-gray-600">${item.desc}</p>
+                <div class="mt-4 flex items-center justify-between">
+                  <span class="font-bold text-gray-900">${item.price === '0.00' ? 'Sob consulta' : 'R$ ' + Number(item.price).toFixed(2)}</span>
+                  <div class="flex gap-2">
+                    <button class="btn-detalhe text-sm border border-gray-300 px-3 py-2 rounded">Detalhes</button>
+                    <button class="btn-comprar text-sm bg-yellow-600 text-white px-3 py-2 rounded">Comprar</button>
+                  </div>
+                </div>
+              </div>
+            `;
+                        grid.appendChild(art);
+                    });
+
+                    extrasInserted = true;
+                    btnCatalogo.textContent = 'Mostrar menos';
+                    btnCatalogo.setAttribute('aria-expanded', 'true');
+                } else {
+                    // remover extras (assume que os primeiros 3 são originais)
+                    const produtos = Array.from(grid.querySelectorAll('.produto'));
+                    const originais = produtos.slice(0, 3);
+                    grid.innerHTML = '';
+                    originais.forEach(n => grid.appendChild(n));
+                    extrasInserted = false;
+                    btnCatalogo.textContent = 'Ver catálogo completo';
+                    btnCatalogo.setAttribute('aria-expanded', 'false');
+                }
+            });
+
+            // Helper
+            function capitalize(s) {
+                return s.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+            }
+
+            // Inicializa contadores
+            updateCartUI();
+
+            // Mobile cart button mirrors desktop
+            document.getElementById('mobile-cart').addEventListener('click', function () {
+                alert('Itens no carrinho: ' + cartCount);
+            });
+
+            // Desktop cart button
+            document.getElementById('cart-btn').addEventListener('click', function () {
+                alert('Itens no carrinho: ' + cartCount);
+            });
+
+        })();
+    </script>
+
+</body>
+
+</html>
